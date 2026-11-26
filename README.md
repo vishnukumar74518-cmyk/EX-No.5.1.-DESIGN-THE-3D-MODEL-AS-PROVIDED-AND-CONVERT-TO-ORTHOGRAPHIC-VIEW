@@ -37,6 +37,7 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
+![image](https://github.com/vishnukumar74518-cmyk/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/a059a46f35f7923a1f84e8df5b0c762d0aae0a82/Screenshot%202026-11-26%20192117.png)
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
